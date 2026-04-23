@@ -1,0 +1,59 @@
+﻿body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #222;
+  margin: 0;
+}
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+section {
+  display: grid;
+  gap: 16px;
+}
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+}
+form {
+  display: grid;
+  gap: 10px;
+}
+input {
+  padding: 12px;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  width: 100%;
+}
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+button:hover {
+  background: #1d4ed8;
+}
+.actions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.otp-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 14px;
+}

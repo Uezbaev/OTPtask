@@ -1,0 +1,60 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auth Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <section>
+      <h1>Authentication demo</h1>
+      <div class="card">
+        <form id="register-form">
+          <h2>Register</h2>
+          <input id="register-name" placeholder="Name" />
+          <input id="register-email" type="email" placeholder="Email" required />
+          <input id="register-password" type="password" placeholder="Password" required />
+          <button type="submit">Register</button>
+        </form>
+      </div>
+      <div class="card">
+        <form id="login-form">
+          <h2>Login</h2>
+          <input id="login-email" type="email" placeholder="Email" required />
+          <input id="login-password" type="password" placeholder="Password" required />
+          <button type="submit">Login</button>
+        </form>
+      </div>
+      <div class="card" id="two-factor-card" style="display:none;">
+        <form id="two-factor-form">
+          <h2>Two-Factor Verification</h2>
+          <input id="two-factor-code" type="text" placeholder="Enter 2FA code" maxlength="6" required />
+          <button type="submit">Verify Code</button>
+        </form>
+      </div>
+      <div class="card">
+        <form id="otp-form">
+          <h2>OTP Verification</h2>
+          <input id="otp-email" type="email" placeholder="Email" required />
+          <input id="otp-code" type="text" placeholder="Enter OTP code" maxlength="6" />
+          <div class="otp-buttons">
+            <button type="button" id="send-otp-button">Send OTP</button>
+            <button type="submit" id="verify-otp-button">Verify OTP</button>
+          </div>
+        </form>
+      </div>
+      <div class="card actions">
+        <button id="logout-button">Logout</button>
+        <button id="refresh-button">Refresh Token</button>
+        <button id="users-button">Get Users</button>
+      </div>
+      <div class="card">
+        <pre id="output"></pre>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
